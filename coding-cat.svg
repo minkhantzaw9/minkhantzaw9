@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" fill="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="900" y2="190" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#0b0916"/><stop offset=".55" stop-color="#19132d"/><stop offset="1" stop-color="#0b0916"/>
+  </linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#34245c"/><stop offset="1" stop-color="#11101e"/>
+  </linearGradient>
+  <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#d8ccff"/><stop offset="1" stop-color="#8b72c9"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>
+@keyframes blink{0%,46%,52%,100%{opacity:1}48%,50%{opacity:0}}
+@keyframes tail{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes code{0%{opacity:.25;transform:translateX(0)}50%{opacity:1}100%{opacity:.25;transform:translateX(5px)}}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.tail{transform-origin:615px 132px;animation:tail 2.4s ease-in-out infinite}
+.cat{animation:bob 3s ease-in-out infinite}
+.code1{animation:code 2.2s ease-in-out infinite}
+.code2{animation:code 2.2s ease-in-out .6s infinite}
+.code3{animation:code 2.2s ease-in-out 1.2s infinite}
+</style>
+<rect width="900" height="190" rx="15" fill="url(#bg)"/>
+<g fill="#c4b5fd" opacity=".75">
+  <circle cx="68" cy="38" r="1.2"/><circle cx="153" cy="139" r="1"/><circle cx="252" cy="52" r="1.4"/>
+  <circle cx="710" cy="35" r="1.2"/><circle cx="824" cy="119" r="1"/><circle cx="778" cy="68" r="1.5"/>
+</g>
+<text x="34" y="48" fill="#e9ddff" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2">JUST A CAT, WRITING CODE</text>
+<text x="35" y="73" fill="#a99acb" font-family="monospace" font-size="11" letter-spacing="1.2">DEBUGGING THE UNIVERSE, ONE LINE AT A TIME</text>
+<g transform="translate(38 95)" font-family="monospace" font-size="12">
+  <text class="code1" x="0" y="0" fill="#a78bfa">&gt; npm run build</text>
+  <text class="code2" x="0" y="22" fill="#b8a7e8">✓ compiling ideas...</text>
+  <text class="code3" x="0" y="44" fill="#8bd5ca">✓ all paws on keyboard</text>
+  <rect class="cursor" x="166" y="34" width="7" height="13" rx="1" fill="#c4b5fd"/>
+</g>
+<!-- laptop -->
+<g>
+  <rect x="566" y="54" width="208" height="112" rx="10" fill="#30234e" stroke="#a78bfa" stroke-opacity=".85" stroke-width="2"/>
+  <rect x="576" y="64" width="188" height="91" rx="5" fill="url(#screen)"/>
+  <path d="M550 168H790L776 177H565Z" fill="#7963a9" stroke="#b9a5ed" stroke-opacity=".7"/>
+  <g stroke-linecap="round" stroke-width="2">
+    <path d="M592 84H651" stroke="#a78bfa"/><path d="M592 98H687" stroke="#8bd5ca"/>
+    <path d="M592 112H665" stroke="#d8ccff"/><path d="M592 126H637" stroke="#a78bfa"/>
+  </g>
+  <rect class="cursor" x="643" y="119" width="5" height="12" rx="1" fill="#fff"/>
+</g>
+<!-- pixel-inspired cat -->
+<g class="cat">
+  <path class="tail" d="M618 134C604 128 604 112 615 107C625 103 632 112 627 119" stroke="#a88ce5" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M658 133C658 113 673 99 692 99C711 99 725 114 725 134V150H658Z" fill="url(#fur)" stroke="#e6dcff" stroke-width="2"/>
+  <path d="M669 111L666 88L684 101M699 100L716 87L714 112" fill="#b9a5ed" stroke="#e6dcff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M671 123Q678 117 685 123M698 123Q705 117 712 123" stroke="#30234e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M690 131L694 134L698 131" stroke="#6e579b" stroke-width="2" stroke-linecap="round"/>
+  <path d="M685 138Q694 145 703 138" stroke="#6e579b" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M665 132L645 127M665 138L644 141M714 132L735 127M714 138L735 141" stroke="#e8ddff" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M675 150V159M708 150V159" stroke="#b9a5ed" stroke-width="8" stroke-linecap="round"/>
+</g>
+<path d="M0 1H900M0 189H900" stroke="#8065bd" stroke-opacity=".55"/>
+<rect x=".5" y=".5" width="899" height="189" rx="14.5" stroke="#514078"/>
+</svg>

@@ -18,10 +18,8 @@
 
 - 🎓 Computer Science student at Global Academy.
 - 📍 Based in Bangkok, Thailand.
-- 🧠 Working toward becoming an **Applied Machine Learning Engineer**.
-- 🛠️ Currently strengthening my **JavaScript and frontend engineering** skills while building full-stack applications.
-- 🤖 Interested in bringing AI/ML into useful products, especially tools that solve everyday problems for people and businesses.
-- 🌱 Learning by building, testing, improving, and shipping projects.
+- 💻 I enjoy building software projects and turning ideas into practical applications.
+- 🚀 I value continuous learning, experimentation, and creating useful things.
 
 ### 🧰 Tech Stack & Tools
 

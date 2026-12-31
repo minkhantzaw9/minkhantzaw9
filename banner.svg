@@ -1,14 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" fill="none">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse"><stop stop-color="#0c0909"/><stop offset=".5" stop-color="#171010"/><stop offset="1" stop-color="#0a0707"/></linearGradient><linearGradient id="accent"><stop stop-color="#ef4444"/><stop offset=".5" stop-color="#f59e0b"/><stop offset="1" stop-color="#f87171"/></linearGradient></defs>
-<style>@keyframes sweep{0%{transform:translateX(-300px)}100%{transform:translateX(1000px)}}@keyframes pulse{50%{opacity:.25}}.s{animation:sweep 7s ease-in-out infinite}.p{animation:pulse 2s ease-in-out infinite}</style>
-<rect width="900" height="240" rx="16" fill="url(#bg)"/><rect class="s" x="0" width="220" height="240" fill="#ef4444" opacity=".07"/>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#090812"/><stop offset=".52" stop-color="#151124"/><stop offset="1" stop-color="#090812"/>
+  </linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#a78bfa"/><stop offset=".55" stop-color="#c4b5fd"/><stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#a78bfa" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".16"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+@keyframes sweep{0%{transform:translateX(-320px) skewX(-18deg)}100%{transform:translateX(1180px) skewX(-18deg)}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes draw{0%{stroke-dashoffset:320;opacity:.15}45%{stroke-dashoffset:0;opacity:.9}100%{stroke-dashoffset:0;opacity:.3}}
+.sweep{animation:sweep 7s ease-in-out infinite}.pulse{animation:pulse 2s ease-in-out infinite}
+.face{stroke-dasharray:320;stroke-dashoffset:320;animation:draw 5.5s ease-in-out infinite}
+</style>
+<rect width="900" height="240" rx="16" fill="url(#bg)"/>
+<rect class="sweep" x="0" y="0" width="280" height="240" fill="url(#sweep)"/>
 <circle cx="42" cy="36" r="5" fill="#ff5f56"/><circle cx="60" cy="36" r="5" fill="#ffbd2e"/><circle cx="78" cy="36" r="5" fill="#27c93f"/>
-<text x="98" y="40" fill="#8b949e" font-size="11" font-family="monospace">~/min-khant-zaw/building_ideas.sh</text>
-<rect x="38" y="60" width="250" height="24" rx="12" fill="#181010" stroke="#4a1c1c"/><circle class="p" cx="54" cy="72" r="3.5" fill="#ef4444"/><text x="66" y="76" fill="#f87171" font-size="11" font-family="monospace">CS Student · Bangkok, Thailand</text>
-<text x="38" y="128" fill="#e6edf3" font-size="36" font-weight="800" font-family="Arial,sans-serif">Hi, I'm <tspan fill="url(#accent)">Min Khant Zaw</tspan></text>
-<text x="38" y="156" fill="#8b949e" font-size="19" font-weight="600" font-family="monospace">// Computer Science · AI &amp; Full-Stack</text>
-<line x1="38" y1="178" x2="540" y2="178" stroke="#fff" stroke-opacity=".1"/>
-<text x="38" y="204" fill="#c9d1d9" font-size="13.5" font-style="italic" font-family="Georgia,serif">“Build with curiosity. Improve with every iteration.”</text>
-<g transform="translate(690 42)"><circle class="p" cx="78" cy="78" r="56" stroke="#dc2626" stroke-width="6"/><path d="M48 90 C59 112 97 112 108 90" stroke="#dc2626" stroke-width="6.5" stroke-linecap="round" fill="none"/><circle cx="58" cy="65" r="4" fill="#dc2626"/><circle cx="102" cy="65" r="4" fill="#dc2626"/></g>
-<rect x=".5" y=".5" width="899" height="239" rx="15.5" stroke="#4a1c1c"/>
+<text x="98" y="40" fill="#9b96ad" font-size="11" font-family="monospace">~/min-khant-zaw/building_ideas.sh</text>
+<rect x="38" y="60" width="300" height="24" rx="12" fill="#171326" stroke="#514078"/>
+<circle class="pulse" cx="54" cy="72" r="3.5" fill="#a78bfa"/>
+<text x="66" y="76" fill="#c4b5fd" font-size="11" font-family="monospace">OBSERVER · PATTERN FINDER · BUILDER</text>
+<text x="38" y="137" fill="#f4f1ff" font-size="39" font-weight="800" letter-spacing="1.2" font-family="Arial,sans-serif">MIN KHANT <tspan fill="url(#violet)">ZAW</tspan></text>
+<line x1="38" y1="164" x2="565" y2="164" stroke="#a78bfa" stroke-opacity=".35"/>
+<text x="38" y="190" fill="#c4bfd6" font-size="13" font-family="monospace">COMPUTER SCIENCE · SIAM UNIVERSITY</text>
+<text x="38" y="215" fill="#918aa8" font-size="11" font-family="monospace">Observe closely. Find the pattern. Build the solution.</text>
+<g transform="translate(690 42)">
+  <circle class="face" cx="78" cy="78" r="56" stroke="#a78bfa" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="face" d="M56 58 C55 64 57 69 59 72" stroke="#a78bfa" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="face" d="M100 58 C99 64 101 69 103 72" stroke="#a78bfa" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="face" d="M48 90 C59 112 97 112 108 90" stroke="#a78bfa" stroke-width="6" stroke-linecap="round"/>
+</g>
+<rect x=".5" y=".5" width="899" height="239" rx="15.5" stroke="#514078"/>
 </svg>

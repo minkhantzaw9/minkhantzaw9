@@ -2,13 +2,13 @@
 
 <img src="./banner.svg" alt="Min Khant Zaw — Developer Profile" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=ef4444&center=true&vCenter=true&width=760&lines=Computer+Science+Student;Building+useful+AI-powered+applications;Learning+Full-Stack+%26+Machine+Learning;Turning+ideas+into+working+software" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=Observer.+Pattern+Finder.+Builder.;CS+Student+%40+Siam+University;Builder;Entrepreneur;Vibe+Coder;Systems+Thinker" alt="Animated profile introduction" />
 
-<p>Building practical software through curiosity, problem-solving, and continuous learning.</p>
+<p>Computer Science Student at Global Academy (Siam University, Australia–Bangkok dual-degree) · Bangkok, Thailand</p>
 
 <p>
 <a href="https://github.com/minkhantzaw9"><img src="https://img.shields.io/badge/GitHub-minkhantzaw9-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<img src="https://komarev.com/ghpvc/?username=minkhantzaw9&label=Profile%20Views&color=ef4444&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=minkhantzaw9&label=Profile%20Views&color=a78bfa&style=for-the-badge" alt="Profile Views" />
 </p>
 </div>
 

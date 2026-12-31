@@ -64,13 +64,11 @@
 
 ---
 
-### 🐍 Contribution Snake
+### ✨ Cosmic Shooting Stars
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/output/github-snake.svg" />
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/output/github-snake.svg" width="100%" />
-</picture>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/cosmic-stars.svg?v=20261231" alt="Animated violet cosmic shooting stars" width="100%" />
+</p>
 
 ### 📊 GitHub Activity
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Min Khant Zaw — Developer Profile" width="100%" />
+<img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/banner.svg?v=20261231" alt="Min Khant Zaw — Developer Profile" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=Observer.+Pattern+Finder.+Builder.;CS+Student+%40+Siam+University;Builder;Entrepreneur;Vibe+Coder;Systems+Thinker" alt="Animated profile introduction" />
 

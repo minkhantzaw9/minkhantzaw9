@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/banner.svg?v=20261231" alt="Min Khant Zaw — Developer Profile" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=OBSERVER+%C2%B7+FIRST-PRINCIPLES+THINKING+%C2%B7+PATTERN+SEEKER+%C2%B7+BUILDER;Entrepreneur;Vibe+Coder;Systems+Thinker" alt="Animated profile introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=OBSERVE+%C2%B7+THINK+%C2%B7+BUILD;Entrepreneur;Vibe+Coder;Systems+Thinker" alt="Animated profile introduction" />
 
 <p>Computer Science Student at Global Academy (Siam University, Australia–Bangkok dual-degree) · Bangkok, Thailand</p>
 
@@ -20,16 +20,18 @@
 - 🔍 I enjoy breaking down complex problems, finding patterns, and learning from first principles.
 - 🛠️ I turn ideas into practical software and keep improving through experimentation.
 
-> *“Observe closely. Question assumptions. Find the pattern. Build with purpose.”*
+<blockquote>
+  <p><em>“Every bug leaves a tell. Observe closely, follow the pattern, and the fix is already in front of you.”</em></p>
+</blockquote>
 
 ### 🧰 Tech Stack & Tools
 
-<p align="center"><img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,fastapi,postgres,docker,git,github,vscode,java,cpp&theme=dark" alt="Tech stack" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack.svg?v=20261231" alt="Animated tech stack and tools" width="100%" /></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Machine%20Learning-Exploring-1a0c0c?style=for-the-badge&logo=scikitlearn&logoColor=a78bfa" alt="Machine Learning" />
-<img src="https://img.shields.io/badge/Streamlit-Projects-1a0c0c?style=for-the-badge&logo=streamlit&logoColor=ef4444" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Supabase-Backend-1a0c0c?style=for-the-badge&logo=supabase&logoColor=ef4444" alt="Supabase" />
+<img src="https://img.shields.io/badge/Streamlit-Projects-1a0c0c?style=for-the-badge&logo=streamlit&logoColor=a78bfa" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Supabase-Backend-1a0c0c?style=for-the-badge&logo=supabase&logoColor=a78bfa" alt="Supabase" />
 </p>
 
 ---

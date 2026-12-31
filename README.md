@@ -26,7 +26,25 @@
 
 ### 🧰 Tech Stack & Tools
 
-<p align="center"><img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack.svg?v=20261231-clean1" alt="Animated tech stack and tools" width="100%" /></p>
+**Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp&theme=dark" alt="Python, JavaScript, TypeScript, Java and C++" />
+</p>
+
+**Frontend & Backend**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,fastapi&theme=dark" alt="HTML, CSS, React, Node.js and FastAPI" />
+</p>
+
+**Database, DevOps & Tools**
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,supabase,docker,git,github,vscode&theme=dark" alt="PostgreSQL, Supabase, Docker, Git, GitHub and VS Code" />
+</p>
+
+**Also exploring:** Machine Learning · Streamlit
 
 
 ---

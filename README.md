@@ -30,6 +30,9 @@
   <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack-v2.svg" alt="Animated tech stack cards revealed one by one" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp&theme=dark" alt="Python, JavaScript, TypeScript, Java and C++ logos" />
+</p>
 
 ---
 

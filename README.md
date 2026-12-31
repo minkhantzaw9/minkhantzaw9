@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/banner.svg?v=20261231" alt="Min Khant Zaw — Developer Profile" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=OBSERVE+%C2%B7+THINK+%C2%B7+BUILD;Entrepreneur;Vibe+Coder;Systems+Thinker" alt="Animated profile introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=2200&color=A78BFA&center=true&vCenter=true&width=760&lines=OBSERVE+%C2%B7+THINK+%C2%B7+BUILD;Entrepreneur;Vibe+Coder;Systems+Thinker" alt="Animated profile introduction" />
 
 <p>Computer Science Student at Global Academy (Siam University, Australia–Bangkok dual-degree) · Bangkok, Thailand</p>
 
@@ -26,46 +26,9 @@
 
 ### 🧰 Tech Stack & Tools
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-**⌨️ LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp&theme=dark" alt="Python, JavaScript, TypeScript, Java, C++" />
-
-</td>
-<td align="center" width="50%">
-
-**🎨 FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML, CSS, React" />
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-**⚙️ BACKEND & DATABASE**
-
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase&theme=dark" alt="Node.js, FastAPI, PostgreSQL, Supabase" />
-
-</td>
-<td align="center" width="50%">
-
-**🛠️ DEVOPS & WORKFLOW**
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode&theme=dark" alt="Docker, Git, GitHub, VS Code" />
-
-</td>
-</tr>
-</table>
-
-<sub><strong>Currently exploring</strong> · Machine Learning · Streamlit</sub>
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack.svg?v=20261231-motion2" alt="Animated tech stack cards revealed one by one" width="100%" />
+</p>
 
 
 ---

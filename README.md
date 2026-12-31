@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=ef4444&center=true&vCenter=true&width=760&lines=Computer+Science+Student;Building+useful+AI-powered+applications;Learning+Full-Stack+%26+Machine+Learning;Turning+ideas+into+working+software" alt="Typing SVG" />
 
-<p><strong>Computer Science Student</strong> · Bangkok, Thailand<br/>Interested in <strong>Applied Machine Learning</strong>, full-stack development, and practical software products.</p>
+<p>Building practical software through curiosity, problem-solving, and continuous learning.</p>
 
 <p>
 <a href="https://github.com/minkhantzaw9"><img src="https://img.shields.io/badge/GitHub-minkhantzaw9-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
@@ -14,12 +14,14 @@
 
 ---
 
-### 👋 About Me
+### ⚡ About Me
 
-- 🎓 Computer Science student at Global Academy.
-- 📍 Based in Bangkok, Thailand.
-- 💻 I enjoy building software projects and turning ideas into practical applications.
-- 🚀 I value continuous learning, experimentation, and creating useful things.
+- 🎓 Studying Computer Science at Global Academy (Siam University, AU–TH Dual Degree).
+- 🧠 Passionate about understanding how things work under the hood and turning curiosity into useful software.
+- ⚡ Always exploring better problem-solving approaches, clean code, and new technologies.
+- ☕ **Fuel:** Tea over coffee.
+
+> *“Every bug leaves a tell. Observe closely, follow the pattern, and the fix is already in front of you.”*
 
 ### 🧰 Tech Stack & Tools
 

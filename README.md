@@ -27,7 +27,7 @@
 ### 🧰 Tech Stack & Tools
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack.svg?v=20261231-motion2" alt="Animated tech stack cards revealed one by one" width="100%" />
+  <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack.svg?v=20261231-motion3" alt="Animated tech stack cards revealed one by one" width="100%" />
 </p>
 
 

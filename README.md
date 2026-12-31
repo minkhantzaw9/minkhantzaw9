@@ -64,10 +64,10 @@
 
 ---
 
-### ✨ Cosmic Shooting Stars
+### 🐱 Coding Cat
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/cosmic-stars.svg?v=20261231" alt="Animated violet cosmic shooting stars" width="100%" />
+  <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/coding-cat.svg?v=20261231" alt="Animated violet coding cat at a laptop" width="100%" />
 </p>
 
 ### 📊 GitHub Activity

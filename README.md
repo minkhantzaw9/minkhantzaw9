@@ -16,6 +16,8 @@
 
 ### ⚡ About Me
 
+<p align="center"><sub>CURIOUS MIND · CONTINUOUS LEARNING · PRACTICAL BUILDING</sub></p>
+
 - 🧠 Curious about how systems work under the hood and why they behave the way they do.
 - 🔍 I enjoy breaking down complex problems, finding patterns, and learning from first principles.
 - 🛠️ I turn ideas into practical software and keep improving through experimentation.
@@ -30,19 +32,31 @@
   <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack-v2.svg" alt="Animated tech stack cards revealed one by one" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css,react&theme=dark" alt="Python, JavaScript, TypeScript, Java, C++, HTML, CSS and React logos" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,docker,git,github,vscode&theme=dark" alt="Node.js, FastAPI, PostgreSQL, Supabase, Docker, Git, GitHub and VS Code logos" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=streamlit&theme=dark" alt="Streamlit logo" />
-</p>
+<div align="center">
+
+<sub>LANGUAGES &amp; FRONTEND</sub>
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css,react&theme=dark" alt="Python, JavaScript, TypeScript, Java, C++, HTML, CSS and React logos" />
+
+<br/><br/>
+
+<sub>BACKEND &amp; DATABASE</sub>
+
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase&theme=dark" alt="Node.js, FastAPI, PostgreSQL and Supabase logos" />
+
+<br/><br/>
+
+<sub>DEVOPS &amp; TOOLS</sub>
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,streamlit&theme=dark" alt="Docker, Git, GitHub, VS Code and Streamlit logos" />
+
+</div>
 
 ---
 
 ### 🚀 Projects & Experiments
+
+<p><sub>A FEW THINGS I'VE BEEN BUILDING</sub></p>
 
 | Project | What it is |
 | :--- | :--- |
@@ -61,6 +75,8 @@
 </p>
 
 ### 📊 GitHub Activity
+
+<p align="center"><sub>MY OPEN-SOURCE JOURNEY, ONE COMMIT AT A TIME</sub></p>
 
 <div align="center">
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=minkhantzaw9&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub stats" />

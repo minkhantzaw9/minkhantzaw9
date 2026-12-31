@@ -67,11 +67,11 @@
 ### 📊 GitHub Activity
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=minkhantzaw9&show_icons=true&theme=blood&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minkhantzaw9&layout=compact&theme=blood&hide_border=true&bg_color=0d1117" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=minkhantzaw9&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minkhantzaw9&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Top languages" />
 </div>
 <div align="center">
-<img height="165" src="https://streak-stats.demolab.com/?user=minkhantzaw9&theme=blood&hide_border=true&background=0d1117" alt="GitHub streak" />
+<img height="165" src="https://streak-stats.demolab.com/?user=minkhantzaw9&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub streak" />
 </div>
 
 ---

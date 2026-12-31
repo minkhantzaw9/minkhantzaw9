@@ -31,7 +31,13 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp&theme=dark" alt="Python, JavaScript, TypeScript, Java and C++ logos" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css,react&theme=dark" alt="Python, JavaScript, TypeScript, Java, C++, HTML, CSS and React logos" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,docker,git,github,vscode&theme=dark" alt="Node.js, FastAPI, PostgreSQL, Supabase, Docker, Git, GitHub and VS Code logos" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=streamlit&theme=dark" alt="Streamlit logo" />
 </p>
 
 ---

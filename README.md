@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/banner.svg?v=20261231" alt="Min Khant Zaw — Developer Profile" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=Observer.+Pattern+Finder.+Builder.;CS+Student+%40+Siam+University;Builder;Entrepreneur;Vibe+Coder;Systems+Thinker" alt="Animated profile introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=Observer.;First-Principles+Thinker.;Pattern+Seeker.;Builder." alt="Animated profile introduction" />
 
 <p>Computer Science Student at Global Academy (Siam University, Australia–Bangkok dual-degree) · Bangkok, Thailand</p>
 
@@ -16,19 +16,18 @@
 
 ### ⚡ About Me
 
-- 🎓 Studying Computer Science at Global Academy (Siam University, AU–TH Dual Degree).
-- 🧠 Passionate about understanding how things work under the hood and turning curiosity into useful software.
-- ⚡ Always exploring better problem-solving approaches, clean code, and new technologies.
-- ☕ **Fuel:** Tea over coffee.
+- 🧠 Curious about how systems work under the hood and why they behave the way they do.
+- 🔍 I enjoy breaking down complex problems, finding patterns, and learning from first principles.
+- 🛠️ I turn ideas into practical software and keep improving through experimentation.
 
-> *“Every bug leaves a tell. Observe closely, follow the pattern, and the fix is already in front of you.”*
+> *“Observe closely. Question assumptions. Find the pattern. Build with purpose.”*
 
 ### 🧰 Tech Stack & Tools
 
 <p align="center"><img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,fastapi,postgres,docker,git,github,vscode,java,cpp&theme=dark" alt="Tech stack" /></p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Machine%20Learning-Exploring-1a0c0c?style=for-the-badge&logo=scikitlearn&logoColor=ef4444" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/Machine%20Learning-Exploring-1a0c0c?style=for-the-badge&logo=scikitlearn&logoColor=a78bfa" alt="Machine Learning" />
 <img src="https://img.shields.io/badge/Streamlit-Projects-1a0c0c?style=for-the-badge&logo=streamlit&logoColor=ef4444" alt="Streamlit" />
 <img src="https://img.shields.io/badge/Supabase-Backend-1a0c0c?style=for-the-badge&logo=supabase&logoColor=ef4444" alt="Supabase" />
 </p>

@@ -1,65 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="204" viewBox="0 0 900 204" fill="none">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="900" y2="132" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#0b0916"/><stop offset=".5" stop-color="#17112b"/><stop offset="1" stop-color="#0b0916"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="900" y2="204" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#0b0916"/><stop offset=".52" stop-color="#19132d"/><stop offset="1" stop-color="#0b0916"/>
   </linearGradient>
-  <linearGradient id="edge" x1="0" y1="0" x2="900" y2="0">
-    <stop stop-color="#8b5cf6" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".7"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  <linearGradient id="line" x1="0" y1="0" x2="900" y2="0">
+    <stop stop-color="#8b5cf6" stop-opacity="0"/><stop offset=".5" stop-color="#c4b5fd" stop-opacity=".85"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#a78bfa" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".12"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
     <stop stop-color="#292044"/><stop offset="1" stop-color="#171326"/>
   </linearGradient>
 </defs>
 <style>
-@keyframes glideA{from{transform:translateX(0)}to{transform:translateX(-900px)}}
-@keyframes glideB{from{transform:translateX(-900px)}to{transform:translateX(0)}}
-@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
-.trackA{animation:glideA 34s linear infinite}
-.trackB{animation:glideB 40s linear infinite}
-.glow{animation:pulse 3s ease-in-out infinite}
+@keyframes scan{0%{transform:translateX(-320px)}100%{transform:translateX(1220px)}}
+@keyframes breathe{0%,100%{opacity:.35}50%{opacity:.85}}
+.scan{animation:scan 11s ease-in-out infinite}
+.dot{animation:breathe 3.2s ease-in-out infinite}
 </style>
-<rect width="900" height="132" rx="14" fill="url(#bg)"/>
-<path d="M0 1H900" stroke="url(#edge)"/>
-<path d="M0 131H900" stroke="url(#edge)"/>
-<text x="24" y="23" fill="#b9a8f7" font-family="monospace" font-size="10" letter-spacing="2">LANGUAGES · FRAMEWORKS · TOOLS</text>
-<circle class="glow" cx="876" cy="19" r="3" fill="#a78bfa"/>
-<defs>
-  <g id="row">
-    <g font-family="monospace" font-size="13" font-weight="600" text-anchor="middle">
-      <rect x="0" y="0" width="108" height="38" rx="10" fill="url(#chip)" stroke="#6d55a5"/><text x="54" y="24" fill="#ddd6fe">PYTHON</text>
-      <rect x="120" y="0" width="132" height="38" rx="10" fill="url(#chip)" stroke="#6d55a5"/><text x="186" y="24" fill="#ddd6fe">JAVASCRIPT</text>
-      <rect x="264" y="0" width="116" height="38" rx="10" fill="url(#chip)" stroke="#6d55a5"/><text x="322" y="24" fill="#ddd6fe">TYPESCRIPT</text>
-      <rect x="392" y="0" width="92" height="38" rx="10" fill="url(#chip)" stroke="#6d55a5"/><text x="438" y="24" fill="#ddd6fe">REACT</text>
-      <rect x="496" y="0" width="112" height="38" rx="10" fill="url(#chip)" stroke="#6d55a5"/><text x="552" y="24" fill="#ddd6fe">NODE.JS</text>
-      <rect x="620" y="0" width="104" height="38" rx="10" fill="url(#chip)" stroke="#6d55a5"/><text x="672" y="24" fill="#ddd6fe">FASTAPI</text>
-      <rect x="736" y="0" width="140" height="38" rx="10" fill="url(#chip)" stroke="#6d55a5"/><text x="806" y="24" fill="#ddd6fe">POSTGRESQL</text>
-    </g>
-  </g>
-</defs>
-<g class="trackA" transform="translate(12 34)">
-  <use href="#row"/><use href="#row" x="900"/>
+<rect width="900" height="204" rx="16" fill="url(#bg)"/>
+<path d="M0 1H900 M0 203H900" stroke="url(#line)"/>
+<rect class="scan" x="0" y="0" width="250" height="204" fill="url(#shine)"/>
+<text x="26" y="29" fill="#eee9ff" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.4">TECH STACK &amp; TOOLS</text>
+<circle class="dot" cx="872" cy="24" r="3" fill="#a78bfa"/>
+<g font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#a78bfa">
+  <text x="26" y="62">LANGUAGES &amp; FRONTEND</text>
+  <text x="26" y="111">BACKEND &amp; DATA</text>
+  <text x="26" y="160">TOOLS &amp; ML</text>
 </g>
-<g class="trackB" transform="translate(12 82)">
-  <g font-family="monospace" font-size="12" font-weight="600" text-anchor="middle">
-    <rect x="0" y="0" width="92" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="46" y="22" fill="#c4b5fd">DOCKER</text>
-    <rect x="104" y="0" width="74" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="141" y="22" fill="#c4b5fd">GIT</text>
-    <rect x="190" y="0" width="92" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="236" y="22" fill="#c4b5fd">GITHUB</text>
-    <rect x="294" y="0" width="94" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="341" y="22" fill="#c4b5fd">JAVA</text>
-    <rect x="400" y="0" width="74" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="437" y="22" fill="#c4b5fd">C++</text>
-    <rect x="486" y="0" width="156" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="564" y="22" fill="#c4b5fd">MACHINE LEARNING</text>
-    <rect x="654" y="0" width="104" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="706" y="22" fill="#c4b5fd">STREAMLIT</text>
-    <rect x="770" y="0" width="110" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="825" y="22" fill="#c4b5fd">SUPABASE</text>
+<g font-family="monospace" font-size="12" font-weight="600" text-anchor="middle">
+  <!-- Languages and frontend -->
+  <g fill="url(#chip)" stroke="#7259a8">
+    <rect x="220" y="43" width="82" height="29" rx="8"/><rect x="312" y="43" width="112" height="29" rx="8"/>
+    <rect x="434" y="43" width="100" height="29" rx="8"/><rect x="544" y="43" width="75" height="29" rx="8"/>
+    <rect x="629" y="43" width="70" height="29" rx="8"/><rect x="709" y="43" width="75" height="29" rx="8"/>
   </g>
-  <g transform="translate(900 0)" font-family="monospace" font-size="12" font-weight="600" text-anchor="middle">
-    <rect x="0" y="0" width="92" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="46" y="22" fill="#c4b5fd">DOCKER</text>
-    <rect x="104" y="0" width="74" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="141" y="22" fill="#c4b5fd">GIT</text>
-    <rect x="190" y="0" width="92" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="236" y="22" fill="#c4b5fd">GITHUB</text>
-    <rect x="294" y="0" width="94" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="341" y="22" fill="#c4b5fd">JAVA</text>
-    <rect x="400" y="0" width="74" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="437" y="22" fill="#c4b5fd">C++</text>
-    <rect x="486" y="0" width="156" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="564" y="22" fill="#c4b5fd">MACHINE LEARNING</text>
-    <rect x="654" y="0" width="104" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="706" y="22" fill="#c4b5fd">STREAMLIT</text>
-    <rect x="770" y="0" width="110" height="34" rx="9" fill="url(#chip)" stroke="#6d55a5"/><text x="825" y="22" fill="#c4b5fd">SUPABASE</text>
+  <g fill="#e5ddff">
+    <text x="261" y="62">PYTHON</text><text x="368" y="62">JAVASCRIPT</text><text x="484" y="62">TYPESCRIPT</text>
+    <text x="581" y="62">REACT</text><text x="664" y="62">HTML</text><text x="746" y="62">CSS</text>
+  </g>
+  <!-- Backend and data -->
+  <g fill="url(#chip)" stroke="#7259a8">
+    <rect x="220" y="92" width="86" height="29" rx="8"/><rect x="316" y="92" width="94" height="29" rx="8"/>
+    <rect x="420" y="92" width="120" height="29" rx="8"/><rect x="550" y="92" width="105" height="29" rx="8"/>
+    <rect x="665" y="92" width="104" height="29" rx="8"/>
+  </g>
+  <g fill="#e5ddff">
+    <text x="263" y="111">NODE.JS</text><text x="363" y="111">FASTAPI</text><text x="480" y="111">POSTGRESQL</text>
+    <text x="602" y="111">SUPABASE</text><text x="717" y="111">STREAMLIT</text>
+  </g>
+  <!-- Tools and ML -->
+  <g fill="url(#chip)" stroke="#7259a8">
+    <rect x="220" y="141" width="82" height="29" rx="8"/><rect x="312" y="141" width="70" height="29" rx="8"/>
+    <rect x="392" y="141" width="88" height="29" rx="8"/><rect x="490" y="141" width="88" height="29" rx="8"/>
+    <rect x="588" y="141" width="74" height="29" rx="8"/><rect x="672" y="141" width="145" height="29" rx="8"/>
+  </g>
+  <g fill="#e5ddff">
+    <text x="261" y="160">DOCKER</text><text x="347" y="160">GIT</text><text x="436" y="160">GITHUB</text>
+    <text x="534" y="160">JAVA</text><text x="625" y="160">C++</text><text x="744" y="160">MACHINE LEARNING</text>
   </g>
 </g>
-<rect x=".5" y=".5" width="899" height="131" rx="13.5" stroke="#514078"/>
+<rect x=".5" y=".5" width="899" height="203" rx="15.5" stroke="#514078"/>
 </svg>

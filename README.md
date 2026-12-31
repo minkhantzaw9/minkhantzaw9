@@ -32,25 +32,9 @@
   <img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack-v2.svg" alt="Animated tech stack cards revealed one by one" width="100%" />
 </p>
 
-<div align="center">
-
-<sub>LANGUAGES &amp; FRONTEND</sub>
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css,react&theme=dark" alt="Python, JavaScript, TypeScript, Java, C++, HTML, CSS and React logos" />
-
-<br/><br/>
-
-<sub>BACKEND &amp; DATABASE</sub>
-
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase&theme=dark" alt="Node.js, FastAPI, PostgreSQL and Supabase logos" />
-
-<br/><br/>
-
-<sub>DEVOPS &amp; TOOLS</sub>
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,streamlit&theme=dark" alt="Docker, Git, GitHub, VS Code and Streamlit logos" />
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css,react,nodejs,fastapi,postgres,supabase,docker,git,github,vscode,streamlit&theme=dark" alt="Technology logos" />
+</p>
 
 ---
 

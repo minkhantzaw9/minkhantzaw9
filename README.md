@@ -26,13 +26,8 @@
 
 ### 🧰 Tech Stack & Tools
 
-<p align="center"><img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack.svg?v=20261231" alt="Animated tech stack and tools" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/minkhantzaw9/minkhantzaw9/main/tech-stack.svg?v=20261231-clean1" alt="Animated tech stack and tools" width="100%" /></p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Machine%20Learning-Exploring-1a0c0c?style=for-the-badge&logo=scikitlearn&logoColor=a78bfa" alt="Machine Learning" />
-<img src="https://img.shields.io/badge/Streamlit-Projects-1a0c0c?style=for-the-badge&logo=streamlit&logoColor=a78bfa" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Supabase-Backend-1a0c0c?style=for-the-badge&logo=supabase&logoColor=a78bfa" alt="Supabase" />
-</p>
 
 ---
 

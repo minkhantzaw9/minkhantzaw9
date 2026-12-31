@@ -26,25 +26,46 @@
 
 ### 🧰 Tech Stack & Tools
 
-**Languages**
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp&theme=dark" alt="Python, JavaScript, TypeScript, Java and C++" />
-</p>
+<table>
+<tr>
+<td align="center" width="50%">
 
-**Frontend & Backend**
+**⌨️ LANGUAGES**
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,fastapi&theme=dark" alt="HTML, CSS, React, Node.js and FastAPI" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp&theme=dark" alt="Python, JavaScript, TypeScript, Java, C++" />
 
-**Database, DevOps & Tools**
+</td>
+<td align="center" width="50%">
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,supabase,docker,git,github,vscode&theme=dark" alt="PostgreSQL, Supabase, Docker, Git, GitHub and VS Code" />
-</p>
+**🎨 FRONTEND**
 
-**Also exploring:** Machine Learning · Streamlit
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML, CSS, React" />
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+**⚙️ BACKEND & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase&theme=dark" alt="Node.js, FastAPI, PostgreSQL, Supabase" />
+
+</td>
+<td align="center" width="50%">
+
+**🛠️ DEVOPS & WORKFLOW**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode&theme=dark" alt="Docker, Git, GitHub, VS Code" />
+
+</td>
+</tr>
+</table>
+
+<sub><strong>Currently exploring</strong> · Machine Learning · Streamlit</sub>
+
+</div>
 
 
 ---
@@ -56,9 +77,6 @@
 | **[FillFlow](https://github.com/minkhantzaw9/FillFlow)** | A product-focused app project that I am actively improving. |
 | **[PocketKo](https://github.com/minkhantzaw9/PocketKo)** | A personal app project and product-building experiment. |
 | **[MindMaster](https://github.com/minkhantzaw9/MindMaster)** | An AI study-assistant project exploring better learning workflows. |
-| **[AI Study Assistant](https://github.com/minkhantzaw9/ai-study-assistant)** | An experiment in building AI-supported study tools. |
-| **[AI Automation Journey](https://github.com/minkhantzaw9/ai-automation-journey)** | Notes and experiments while learning AI automation. |
-| **[Lesson 12 — CI/CD](https://github.com/minkhantzaw9/lesson-12-ci-cd)** | Coursework and practice with CI/CD workflows. |
 
 > Some repositories are private, so visitors may not be able to open every project. I’ll keep this section updated as projects become public.
 
